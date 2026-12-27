@@ -14,12 +14,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vishalchaudhary/glowpuddle/raw/main/media/glowpuddle-film.mp4">Download the film with sound (40 seconds, 9 MB)</a> · <a href="https://glowpuddle.com">Website</a> · <a href="https://glowpuddle.com/docs">User guide</a>
+  <a href="https://glowpuddle.com">Website</a> · <a href="https://glowpuddle.com/docs">User guide</a>
 </p>
 
 GlowPuddle looks at the picture on your Windows 11 PC and colours your WLED, Govee and LIFX lights to match, while you watch. If a police car drives through the scene, your room goes red, then blue.
 
 You don't need a sync box or a camera, because GlowPuddle runs on the PC that shows the picture. It needs very little of your PC, so you can leave it running. Your lights are controlled over your home network, without an account or a cloud service.
+
+## Watch the film
+
+It takes 40 seconds and has sound.
+
+https://github.com/user-attachments/assets/d6ea00ba-be7b-408a-8ba2-ac6c2ecb086a
 
 ## See it
 
