@@ -62,7 +62,7 @@ Netflix and other protected video can look black to Windows programs, and then t
 
 - **Vote for an idea:** open it in [the list](../../issues?q=is%3Aissue+is%3Aopen+label%3Aidea+sort%3Areactions-%2B1-desc) and press 👍 on the first post.
 - **See what changed:** the [releases](../../releases) list will start with version 1.0.0.
-- **No GitHub account?** Write to [support@getmanythings.com](mailto:support@getmanythings.com?subject=GlowPuddle%20Support).
+- **No GitHub account?** Write to [support@glowpuddle.com](mailto:support@glowpuddle.com?subject=GlowPuddle%20Support).
 
 **Everything you post here is public.** From version 1.0.0 you can add a problem report: open **Diagnostics** in the setup page and press **Make a report**. It leaves out names, network addresses and the PIN, but read it before you attach it. With an older version, just tell us what happened. An exported setup can hold private things, so please send that by email.
 
