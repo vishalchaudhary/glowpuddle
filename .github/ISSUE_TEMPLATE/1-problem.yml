@@ -4,18 +4,12 @@ labels: [bug]
 body:
   - type: markdown
     attributes:
-      value: "Thank you. Three answers are enough. **Everything you post here is public**, so leave out passwords, addresses and names."
+      value: "Thank you. Two answers are enough. **Everything you post here is public**, so leave out passwords, addresses and names."
   - type: textarea
     id: what
     attributes:
       label: What happened, and what did you expect?
       placeholder: "I started a film, and the strip on the left stayed dark. The right side was fine."
-    validations: {required: true}
-  - type: dropdown
-    id: where
-    attributes:
-      label: Where do you use GlowPuddle?
-      options: [Windows 11, Kodi, I'm not sure]
     validations: {required: true}
   - type: input
     id: lights
@@ -26,8 +20,8 @@ body:
   - type: textarea
     id: report
     attributes:
-      label: Problem report (Windows)
-      description: "From version 1.0.0. It helps a lot. In the setup page open Diagnostics, press Make a report, read it, save it and drag the file here. On Kodi, please send the log by email instead: it can hold private things."
+      label: Problem report
+      description: "From version 1.0.0. It helps a lot. In the setup page open Diagnostics, press Make a report, read it, save it and drag the file here."
   - type: input
     id: version
     attributes:

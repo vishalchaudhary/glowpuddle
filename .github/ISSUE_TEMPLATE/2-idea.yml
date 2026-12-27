@@ -17,8 +17,3 @@ body:
     attributes:
       label: Is it about a light we don't support?
       description: "The brand and the model number. It is on the light, the power supply or in its app."
-  - type: dropdown
-    id: where
-    attributes:
-      label: Where would you use it?
-      options: [Windows 11, Kodi, Both]
