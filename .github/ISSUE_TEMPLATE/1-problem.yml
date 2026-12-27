@@ -27,7 +27,7 @@ body:
     id: report
     attributes:
       label: Problem report (Windows)
-      description: "It helps a lot. In the setup page open Diagnostics, press Make a report, read it, save it and drag the file here. On Kodi, please send the log by email instead: it can hold private things."
+      description: "From version 1.0.0. It helps a lot. In the setup page open Diagnostics, press Make a report, read it, save it and drag the file here. On Kodi, please send the log by email instead: it can hold private things."
   - type: input
     id: version
     attributes:
