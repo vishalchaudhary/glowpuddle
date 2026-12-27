@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="media/glowpuddle-film.mp4"><img src="media/preview.webp" width="100%" alt="The same film on two screens. On the left the wall stays dark. On the right, with GlowPuddle, the wall lights up with the blast. Then a police car colours a desk red and blue, and a living room glows orange."></a>
+  <img src="media/preview.webp" width="100%" alt="The same film on two screens. On the left the wall stays dark. On the right, with GlowPuddle, the wall lights up with the blast. Then a police car colours a desk red and blue, and a living room glows orange.">
 </p>
 
 <h1 align="center">GlowPuddle</h1>
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="media/glowpuddle-film.mp4">Watch the film with sound (40 seconds)</a> · <a href="https://glowpuddle.com">Website</a> · <a href="https://glowpuddle.com/docs">User guide</a>
+  <a href="https://github.com/vishalchaudhary/glowpuddle/raw/main/media/glowpuddle-film.mp4">Download the film with sound (40 seconds, 9 MB)</a> · <a href="https://glowpuddle.com">Website</a> · <a href="https://glowpuddle.com/docs">User guide</a>
 </p>
 
 GlowPuddle looks at the picture on your Windows 11 PC or Kodi box and colours your WLED, Govee and LIFX lights to match, while you watch. If a police car drives through the scene, your room goes red, then blue.
