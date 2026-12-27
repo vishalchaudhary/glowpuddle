@@ -1,0 +1,35 @@
+name: Report a problem
+description: Something is broken or doesn't do what you expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you. Three answers are enough. **Everything you post here is public**, so leave out passwords, addresses and names."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      placeholder: "I started a film, and the strip on the left stayed dark. The right side was fine."
+    validations: {required: true}
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where do you use GlowPuddle?
+      options: [Windows 11, Kodi, I'm not sure]
+    validations: {required: true}
+  - type: input
+    id: lights
+    attributes:
+      label: Which lights?
+      placeholder: "WLED strip, 120 LEDs, and a LIFX bulb"
+    validations: {required: true}
+  - type: textarea
+    id: report
+    attributes:
+      label: Problem report (Windows)
+      description: "It helps a lot. In the setup page open Diagnostics, press Make a report, read it, save it and drag the file here. On Kodi, please send the log by email instead: it can hold private things."
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "It is on the About page. The problem report has it too."

@@ -1,0 +1,28 @@
+GlowPuddle: software licence (DRAFT, pending legal review)
+
+Copyright (c) 2026 Vishal Chaudhary. All rights reserved.
+
+This licence covers the Kodi add-on "service.glowback", its repository add-on,
+the test version of GlowPuddle for Windows from our website, and their setup
+page, tools and documentation (the "Software"). The Software is licensed, not
+sold.
+
+1. The Microsoft Store version is not covered here. If you get GlowPuddle from
+   the Microsoft Store, the licence terms shown there apply.
+2. What you may do. You may download, install and use the Software free of
+   charge on devices you own or control.
+3. What you may not do. You may not redistribute, sell, rent, sublicense or
+   publish the Software or any part of it, remove copyright notices or this
+   licence, or make other products from it, except where the law allows it.
+4. No warranty. The Software is provided "as is", without warranty of any
+   kind. As far as the law permits, we are not liable for damages from its
+   use. Nothing here limits rights you have by law and that cannot be
+   excluded, such as consumer rights.
+5. Parts by others. Some parts come from other projects under their own
+   licences, which apply to those parts.
+6. Names of others. Kodi is a registered trademark of the XBMC Foundation.
+   WLED, Govee, LIFX and other names belong to their owners. GlowPuddle is not
+   affiliated with them or endorsed by them.
+
+Versions of GlowBack up to and including 1.7.0 were made available under the
+MIT licence; that grant is not affected for those versions.

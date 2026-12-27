@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Write an email instead
+    url: https://glowpuddle.com/support
+    about: No GitHub account, or something private to send? Our support page has the address.
+  - name: Something doesn't light up? Read this first
+    url: https://glowpuddle.com/docs#troubleshooting
+    about: The usual causes, and what to do about them.

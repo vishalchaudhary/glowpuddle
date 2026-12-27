@@ -1,0 +1,24 @@
+name: Suggest an idea
+description: A feature you miss, or a light you want us to support
+labels: [idea]
+body:
+  - type: markdown
+    attributes:
+      value: "Is it already in [the list](https://github.com/vishalchaudhary/glowpuddle/issues?q=is%3Aissue+label%3Aidea)? Then press 👍 on it: we look at the votes."
+  - type: textarea
+    id: want
+    attributes:
+      label: What would you like to do?
+      description: "Tell us what you want to happen in your room. We'll work out how."
+      placeholder: "I want only the lamp behind the sofa to follow the film, and the rest to stay off."
+    validations: {required: true}
+  - type: input
+    id: light
+    attributes:
+      label: Is it about a light we don't support?
+      description: "The brand and the model number. It is on the light, the power supply or in its app."
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where would you use it?
+      options: [Windows 11, Kodi, Both]
