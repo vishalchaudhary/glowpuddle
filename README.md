@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://glowpuddle.com/windows"><img src="media/button-windows.svg" height="44" alt="Get it for Windows"></a>
+  <a href="https://glowpuddle.com/windows"><img src="media/button-windows-soon.svg" height="44" alt="Coming soon to the Microsoft Store"></a>
 </p>
 
 <p align="center">
@@ -47,7 +47,7 @@ https://github.com/user-attachments/assets/d6ea00ba-be7b-408a-8ba2-ac6c2ecb086a
 
 ## What you need
 
-- **A PC with Windows 11.** Today you get a free test version. It isn't signed yet, so Windows may warn you when you open it, and some newer PCs block it. We're bringing GlowPuddle to the Microsoft Store. There you'll have the free week from the film, and then you buy it once.
+- **A PC with Windows 11.** GlowPuddle is coming soon to the Microsoft Store. You'll have the free week from the film, and then you buy it once.
 - **A WLED, Govee or LIFX light** on the same home network. We use WLED ourselves. So far we've tried three Govee models and one LIFX bulb, so [look yours up first](https://glowpuddle.com/compatibility). Govee lights need LAN Control, which you switch on in the Govee Home app, and most of them show one colour at a time.
 - **To see left and right on your wall:** a strip that can show several colours, or lights on both sides of the screen.
 
