@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.microsoft.com/detail/9NKHPD67P24M"><img src="media/button-store.svg" height="44" alt="Get it from the Microsoft Store"></a><br>
+  <a href="https://apps.microsoft.com/detail/9NKHPD67P24M?cid=gh"><img src="media/button-store.svg" height="44" alt="Get it from the Microsoft Store"></a><br>
   Free for 7 days. Then buy it once, with no subscription.
 </p>
 
@@ -48,7 +48,7 @@ https://github.com/user-attachments/assets/d6ea00ba-be7b-408a-8ba2-ac6c2ecb086a
 
 ## What you need
 
-- **A PC with Windows 11 and a Microsoft account.** Get GlowPuddle from the [Microsoft Store](https://apps.microsoft.com/detail/9NKHPD67P24M). Every feature is free for 7 days. Then you buy it once for US$9.99, or the price the Store shows for your country.
+- **A PC with Windows 11 and a Microsoft account.** Get GlowPuddle from the [Microsoft Store](https://apps.microsoft.com/detail/9NKHPD67P24M?cid=gh). Every feature is free for 7 days. Then you buy it once for US$9.99, or the price the Store shows for your country.
 - **A WLED, Govee or LIFX light** on the same home network. We use WLED ourselves. So far we've tried three Govee models and one LIFX bulb, so [look yours up first](https://glowpuddle.com/compatibility). Govee lights need LAN Control, which you switch on in the Govee Home app, and most of them show one colour at a time.
 - **To see left and right on your wall:** a strip that can show several colours, or lights on both sides of the screen.
 
